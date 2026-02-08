@@ -1,0 +1,36 @@
+# cuml.accel default configuration
+#
+# These settings control the behavior of the sklearn zero-code-change
+# GPU acceleration workflow.
+
+# Activation settings
+activation:
+  # Method: "cli", "programmatic", "jupyter", or "env_var"
+  method: "cli"
+  # Strict mode: raise errors on GPU failures instead of CPU fallback
+  strict: false
+  # Disable Unified Virtual Memory (UVM) allocations
+  disable_uvm: false
+
+# Logging settings
+logging:
+  # Log level: "error", "warn", "info", "debug"
+  level: "warn"
+
+# Profiling settings
+profiling:
+  # Enable method-level profiling
+  method_profile: false
+  # Enable line-level profiling
+  line_profile: false
+
+# Example data settings (used by scripts and examples)
+data:
+  # Number of samples to generate for synthetic datasets
+  n_samples: 10000
+  # Number of features
+  n_features: 20
+  # Random seed for reproducibility
+  random_state: 42
+  # Test split ratio
+  test_size: 0.2

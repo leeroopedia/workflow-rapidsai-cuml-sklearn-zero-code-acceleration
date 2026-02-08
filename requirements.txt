@@ -1,0 +1,16 @@
+# Core dependencies
+scikit-learn>=1.2
+numpy>=1.23
+
+# RAPIDS cuML (requires CUDA-capable GPU and appropriate CUDA toolkit)
+# Install via conda or pip with CUDA variant:
+#   pip install cuml-cu12    (for CUDA 12.x)
+#   pip install cuml-cu11    (for CUDA 11.x)
+# Or via conda:
+#   conda install -c rapidsai cuml
+
+# Optional: for examples that use these libraries
+# umap-learn>=0.5
+# hdbscan>=0.8
+# pandas>=1.5
+# matplotlib>=3.5
